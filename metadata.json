@@ -1,0 +1,6 @@
+{
+  "name": "King Luxury Light",
+  "description": "Bespoke architectural chandeliers, crystal luminaires, and precision residential and commercial electrical engineering by King Luxury Light.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
